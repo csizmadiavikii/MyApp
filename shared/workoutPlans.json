@@ -1,0 +1,101 @@
+{
+  "exercises": [
+    { "id": "bench_press", "name": "Fekvenyomás", "muscle_group": "Mell", "equipment": "Rúd" },
+    { "id": "squat", "name": "Guggolás", "muscle_group": "Láb", "equipment": "Rúd" },
+    { "id": "bent_over_row", "name": "Evezés döntött törzzsel", "muscle_group": "Hát", "equipment": "Súlyzó" },
+    { "id": "romanian_deadlift", "name": "Román felhúzás", "muscle_group": "Láb", "equipment": "Rúd" },
+    { "id": "lunge", "name": "Kitörés kézisúlyzóval", "muscle_group": "Láb", "equipment": "Súlyzó" },
+    { "id": "shoulder_press", "name": "Vállból nyomás", "muscle_group": "Váll", "equipment": "Súlyzó" },
+    { "id": "deadlift", "name": "Felhúzás", "muscle_group": "Hát", "equipment": "Rúd" },
+    { "id": "hip_thrust", "name": "Csípőemelés", "muscle_group": "Farizom", "equipment": "Rúd" },
+    { "id": "glute_bridge", "name": "Glute bridge", "muscle_group": "Farizom", "equipment": "Saját testsúly" },
+    { "id": "push_up", "name": "Fekvőtámasz", "muscle_group": "Mell", "equipment": "Saját testsúly" },
+    { "id": "lat_pulldown", "name": "Lehúzás mellhez", "muscle_group": "Hát", "equipment": "Gép" },
+    { "id": "chest_press_machine", "name": "Mellnyomó gép", "muscle_group": "Mell", "equipment": "Gép" },
+    { "id": "seated_row_machine", "name": "Ülő evezés gépen", "muscle_group": "Hát", "equipment": "Gép" },
+    { "id": "leg_press", "name": "Lábtoló gép", "muscle_group": "Láb", "equipment": "Gép" },
+    { "id": "lateral_raise", "name": "Oldalemelés", "muscle_group": "Váll", "equipment": "Súlyzó" },
+    { "id": "biceps_curl", "name": "Bicepsz", "muscle_group": "Kar", "equipment": "Súlyzó" },
+    { "id": "triceps_extension", "name": "Tricepsz", "muscle_group": "Kar", "equipment": "Súlyzó" },
+    { "id": "plank", "name": "Plank", "muscle_group": "Core", "equipment": "Saját testsúly" },
+    { "id": "dead_bug", "name": "Dead bug", "muscle_group": "Core", "equipment": "Saját testsúly" },
+    { "id": "bird_dog", "name": "Bird dog", "muscle_group": "Core", "equipment": "Saját testsúly" },
+    { "id": "mountain_climber", "name": "Mountain climber", "muscle_group": "Core", "equipment": "Saját testsúly" },
+    { "id": "burpee", "name": "Burpee", "muscle_group": "Teljes test", "equipment": "Saját testsúly" },
+    { "id": "mobility_flow", "name": "Mobilitás flow", "muscle_group": "Teljes test", "equipment": "Saját testsúly" }
+  ],
+  "sets": {
+    "general": {
+      "slots": [
+        [{ "id": "bench_press", "equipment": "Súlyzó" }, { "id": "bench_press" }, { "id": "chest_press_machine" }, { "id": "push_up" }],
+        [{ "id": "bent_over_row" }, { "id": "seated_row_machine" }, { "id": "lat_pulldown" }],
+        [{ "id": "shoulder_press" }],
+        [{ "id": "lunge" }, { "id": "leg_press" }, { "id": "squat" }, { "id": "squat", "equipment": "Saját testsúly" }]
+      ],
+      "fill": [{ "id": "plank" }, { "id": "glute_bridge" }]
+    },
+    "bodyweight": {
+      "slots": [[{ "id": "push_up" }], [{ "id": "squat", "equipment": "Saját testsúly" }], [{ "id": "plank" }]]
+    },
+    "strength": {
+      "slots": [
+        [{ "id": "squat" }, { "id": "leg_press" }, { "id": "lunge" }, { "id": "squat", "equipment": "Saját testsúly" }],
+        [{ "id": "bench_press" }, { "id": "bench_press", "equipment": "Súlyzó" }, { "id": "chest_press_machine" }, { "id": "push_up" }],
+        [{ "id": "romanian_deadlift" }, { "id": "hip_thrust" }, { "id": "glute_bridge" }]
+      ]
+    },
+    "recovery": {
+      "slots": [[{ "id": "mobility_flow" }], [{ "id": "glute_bridge" }], [{ "id": "dead_bug" }]]
+    },
+    "core": {
+      "slots": [[{ "id": "plank" }], [{ "id": "dead_bug" }], [{ "id": "bird_dog" }]]
+    },
+    "hiit": {
+      "slots": [[{ "id": "burpee" }], [{ "id": "mountain_climber" }], [{ "id": "squat", "equipment": "Saját testsúly" }], [{ "id": "push_up" }]]
+    },
+    "upper": {
+      "slots": [
+        [{ "id": "bench_press", "equipment": "Súlyzó" }, { "id": "bench_press" }, { "id": "chest_press_machine" }, { "id": "push_up" }],
+        [{ "id": "bent_over_row" }, { "id": "seated_row_machine" }, { "id": "lat_pulldown" }],
+        [{ "id": "shoulder_press" }],
+        [{ "id": "lateral_raise" }]
+      ],
+      "fill": [{ "id": "bird_dog" }, { "id": "plank" }]
+    },
+    "upper_core": {
+      "slots": [
+        [{ "id": "bench_press", "equipment": "Súlyzó" }, { "id": "bench_press" }, { "id": "chest_press_machine" }, { "id": "push_up" }],
+        [{ "id": "bent_over_row" }, { "id": "seated_row_machine" }, { "id": "lat_pulldown" }],
+        [{ "id": "shoulder_press" }],
+        [{ "id": "plank" }],
+        [{ "id": "dead_bug" }]
+      ]
+    },
+    "machine": {
+      "slots": [[{ "id": "chest_press_machine" }], [{ "id": "seated_row_machine" }], [{ "id": "leg_press" }], [{ "id": "lat_pulldown" }]]
+    }
+  },
+  "todayPlans": {
+    "noCycle": {
+      "default": { "titleKey": "fullBodyStrength", "difficulty": "Közepes", "set": "general" },
+      "lowReadiness": { "titleKey": "lightFullBody", "difficulty": "Könnyű", "set": "recovery" }
+    },
+    "menstrual": {
+      "default": { "titleKey": "gentleFullBody", "difficulty": "Könnyű", "set": "recovery" },
+      "lowReadiness": { "titleKey": "restorativeMobility", "difficulty": "Könnyű", "set": "recovery", "duration": 10 }
+    },
+    "follicular": {
+      "default": { "titleKey": "follicularStrength", "difficulty": "Közepes+", "set": "general" },
+      "lowReadiness": { "titleKey": "technicalStrength", "difficulty": "Közepes", "set": "general" }
+    },
+    "ovulation": {
+      "default": { "titleKey": "ovulationStrength", "difficulty": "Nehéz", "set": "strength" },
+      "lowReadiness": { "titleKey": "steadyStrength", "difficulty": "Közepes", "set": "general" }
+    },
+    "luteal": {
+      "default": { "titleKey": "moderateControl", "difficulty": "Közepes", "set": "general" },
+      "lowReadiness": { "titleKey": "lutealControl", "difficulty": "Könnyű-közepes", "set": "recovery" },
+      "late": { "titleKey": "lutealControl", "difficulty": "Könnyű-közepes", "set": "recovery", "duration": 20 }
+    }
+  }
+}

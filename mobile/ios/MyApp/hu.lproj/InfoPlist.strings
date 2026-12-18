@@ -1,0 +1,2 @@
+/* Az iOS mutatja, amikor az app fotó-hozzáférést kér (profilkép). */
+"NSPhotoLibraryUsageDescription" = "A profilképed kiválasztásához hozzáférés szükséges a fotóidhoz.";

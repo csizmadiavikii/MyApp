@@ -1,0 +1,17 @@
+{
+  "name": "fitness-ai-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test test/*.test.mjs",
+    "test:random": "node --test --test-randomize test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.9"
+  },
+  "dependencies": {
+    "nodemailer": "10.0.13"
+  }
+}

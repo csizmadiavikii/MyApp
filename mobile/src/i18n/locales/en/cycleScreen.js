@@ -1,0 +1,57 @@
+export default {
+  eyebrow: 'Cycle',
+  title: 'Cycle-synced training',
+  dayBadge: 'day',
+  dayBadgeA11y: 'Cycle day {{day}}',
+  todayPhase: 'Today’s phase',
+  tabs: {
+    overview: 'Overview',
+    calendar: 'Calendar',
+    analysis: 'Analysis',
+  },
+
+  overview: {
+    predictions: 'Predictions',
+    predictionsMeta: 'coming days',
+    plan: 'Today’s training plan',
+    avoid: 'Avoid: {{items}}',
+    nutrition: 'Nutrition focus',
+  },
+  calendar: {
+    title: 'Cycle calendar',
+    meta: '{{count}} days',
+    menstrual: 'Menstrual',
+    follicular: 'Follicular',
+    ovulation: 'Ovulation',
+    luteal: 'Luteal',
+    cycleDay: 'D{{day}}',
+  },
+  analysis: {
+    loading: 'Loading your workouts…',
+    loadFailed: 'Couldn’t load your workouts, so there’s no analysis right now.',
+    patternTitle: 'Your cycle pattern',
+    patternMeta: 'your data',
+    patternText:
+      'Luna doesn’t show generic data about women here, but how your own cycle, energy, mood and performance connect.',
+    labTitle: 'Cycle + performance lab',
+    labMeta: 'analysis',
+    knowledgeTitle: 'Knowledge base',
+    knowledgeMeta: 'learn',
+    knowledge: {
+      recovery: 'Menstruation and recovery',
+      pms: 'PMS and training load',
+      ovulation: 'Ovulation and strength days',
+      nutrition: 'Nutrition by cycle phase',
+      hormones: 'Hormones and performance',
+    },
+    askAbout: 'Tell me about: {{topic}}',
+    askHint: 'Opens Luna with this question',
+    questionsTitle: 'Questions for Luna Coach',
+    questionsMeta: 'examples',
+    questions: {
+      lowEnergy: 'I’m on my period and have no energy. What should I train?',
+      legDay: 'I’m just before ovulation. Should I do legs today?',
+      weaker: 'Why am I weaker than last week?',
+    },
+  },
+};

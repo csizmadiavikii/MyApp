@@ -1,0 +1,2 @@
+/* Shown by iOS when the app asks for photo access (profile photo). */
+"NSPhotoLibraryUsageDescription" = "Access to your photos is needed to choose a profile picture.";

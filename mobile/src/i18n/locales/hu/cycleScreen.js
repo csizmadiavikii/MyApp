@@ -1,0 +1,57 @@
+export default {
+  eyebrow: 'Ciklus',
+  title: 'Ciklusszinkron edzés',
+  dayBadge: 'nap',
+  dayBadgeA11y: '{{day}}. ciklusnap',
+  todayPhase: 'Mai fázis',
+  tabs: {
+    overview: 'Áttekintés',
+    calendar: 'Naptár',
+    analysis: 'Elemzés',
+  },
+
+  overview: {
+    predictions: 'Predikciók',
+    predictionsMeta: 'következő napok',
+    plan: 'Mai edzéstervezés',
+    avoid: 'Kerüld: {{items}}',
+    nutrition: 'Táplálkozási fókusz',
+  },
+  calendar: {
+    title: 'Ciklusnaptár',
+    meta: '{{count}} nap',
+    menstrual: 'Menstruáció',
+    follicular: 'Follikuláris',
+    ovulation: 'Ovuláció',
+    luteal: 'Luteális',
+    cycleDay: '{{day}}.',
+  },
+  analysis: {
+    loading: 'Edzések betöltése…',
+    loadFailed: 'Nem sikerült betölteni az edzéseidet, ezért most nincs elemzés.',
+    patternTitle: 'Saját ciklusmintázat',
+    patternMeta: 'a te adataid',
+    patternText:
+      'Luna itt nem általános női adatokat mutat, hanem azt, hogy nálad hogyan kapcsolódik a ciklus, energia, hangulat és teljesítmény.',
+    labTitle: 'Ciklus + Teljesítmény Labor',
+    labMeta: 'elemzés',
+    knowledgeTitle: 'Tudástár',
+    knowledgeMeta: 'tudás',
+    knowledge: {
+      recovery: 'Menstruáció és regeneráció',
+      pms: 'PMS és edzésterhelés',
+      ovulation: 'Ovuláció és erőnapok',
+      nutrition: 'Táplálkozás ciklus szerint',
+      hormones: 'Hormonok és teljesítmény',
+    },
+    askAbout: 'Mesélj erről: {{topic}}',
+    askHint: 'Megnyitja Lunát ezzel a kérdéssel',
+    questionsTitle: 'Luna Coach kérdések',
+    questionsMeta: 'példák',
+    questions: {
+      lowEnergy: 'Most menstruálok és nincs energiám. Mit eddzek?',
+      legDay: 'Ovuláció előtt vagyok, érdemes ma lábedzést csinálnom?',
+      weaker: 'Miért vagyok gyengébb a múlt heti teljesítményemhez képest?',
+    },
+  },
+};

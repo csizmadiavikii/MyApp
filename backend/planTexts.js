@@ -1,0 +1,31 @@
+export const PLAN_TITLES = {
+  lightFullBody: 'Könnyű teljes test + mobilitás',
+  fullBodyStrength: 'Teljes testes erősítés',
+  restorativeMobility: 'Regeneráló mobilitás és séta',
+  gentleFullBody: 'Kímélő teljes test',
+  technicalStrength: 'Technikás erősítés mérsékelt tempóban',
+  follicularStrength: 'Follikuláris erőépítő edzés',
+  steadyStrength: 'Stabil erőnap, rekord nélkül',
+  ovulationStrength: 'Ovulációs erőnap',
+  lutealControl: 'Luteális kontroll + mobilitás',
+  moderateControl: 'Közepes intenzitású kontroll edzés',
+  upperBodyStrength: 'Felsőtest fókuszú erősítés',
+  metabolicFullBody: 'Metabolikus teljes test',
+  strengthCompound: 'Erő fókuszú alapgyakorlatok',
+  hypertrophyUpperCore: 'Hipertrofia felsőtest + core',
+  fullBodyFoundation: 'Teljes testes alapozó edzés',
+};
+
+export const PLAN_FOCUS = {
+  cycleFriendlyRecovery: 'ciklusbarát regeneráció',
+  risingEnergy: 'emelkedő energia és progresszió',
+  highIntensity: 'magas intenzitás',
+  steadyLoad: 'stabil terhelés',
+  steadyLoadRecovery: 'stabil terhelés és regeneráció',
+  recovery: 'regeneráció',
+  legSparingUpper: 'lábkímélő felsőtest',
+  calorieBurn: 'kalóriaégetés',
+  progressiveOverload: 'progresszív túlterhelés',
+  muscleGain: 'izomnövelés',
+  evenLoad: 'egyenletes terhelés',
+};
